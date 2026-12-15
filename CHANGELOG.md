@@ -21,3 +21,10 @@
   cancelled or failed partial replies with their real status.
 - PySide6 desktop client: conversation list, streaming transcript, Send / Stop, Settings with
   secure key entry, provider and local-only state always visible in the status bar.
+- `scripts/phase1_evidence.py`: drives the real window against real Ollama (send, long reply,
+  Stop, restart in a new process) and saves screenshots to `docs/evidence/`.
+
+### Changed
+
+- `scripts/setup.ps1` is safe to rerun: it reuses an existing `.venv` and reinstalls. Rerun it
+  after moving the repository folder (the editable install stores absolute paths).
