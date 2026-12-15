@@ -1,4 +1,4 @@
-﻿# Task ledger
+# Task ledger
 
 An item is **done** only when it is implemented and has executed evidence. Last updated 2026-12-14.
 
