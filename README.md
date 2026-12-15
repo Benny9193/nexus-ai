@@ -33,6 +33,10 @@ Details and what is still missing on this machine: [docs/prerequisites.md](docs/
 scripts\setup.ps1
 ```
 
+If you move or rename the repository folder, run `scripts\setup.ps1` again. The editable install
+stores absolute paths, and the desktop tests fail with `No module named 'nexus_desktop'` until it
+is reinstalled.
+
 ```powershell
 scripts\run-dev.ps1
 ```
